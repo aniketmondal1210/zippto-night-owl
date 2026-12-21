@@ -42,8 +42,9 @@ stores, and re-test Bengaluru + Mumbai against breakeven thresholds (~47 orders/
 | Bonus | Daytime halo test + 4-week forecast (report); ask-the-data (dashboard) |
 
 ## How to run
+```
 
-```bash
+bash
 pip install -r requirements.txt
 # place the dataset files in data/raw/ (orders.csv, customers.csv, stores.csv,
 # riders.csv, experiment_assignment.csv, cost_sheet.json, cost_rider_by_hour.csv)
@@ -51,8 +52,8 @@ python analysis.py        # cleaning, 12 answers, experiment, outputs/*.csv + me
 python make_charts.py     # charts/*.png
 python make_dashboard.py  # dashboard/index.html
 python make_report.py     # report/*.pdf (needs reportlab + DejaVu fonts for ₹)
-```
 
+```
 SQL: load the CSVs into DuckDB (load `orders.created_at` as VARCHAR — see the warning at
 the top of `sql/answers.sql`) and run the file; it reproduces all 12 answers exactly.
 The pandas and SQL pipelines were cross-checked against each other.
@@ -93,3 +94,6 @@ reconcile). AI was wrong twice, both caught by checks: exact-duplicate detection
       packaging → night store cost; breakeven 47.2 orders/store-night), and (3) why the
       experiment result could be wrong (novelty decay, conditioning on ordering,
       spillovers) — all covered in the report.
+```
+
+`
