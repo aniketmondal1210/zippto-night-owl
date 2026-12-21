@@ -1,0 +1,7 @@
+__pycache__/
+dataset.zip
+data/raw/orders.csv
+data/raw/customers.csv
+data/raw/experiment_assignment.csv
+outputs/cleaned_delivered_orders.csv.gz
+outputs/analysis_run.log
