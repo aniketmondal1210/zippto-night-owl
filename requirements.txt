@@ -1,0 +1,7 @@
+pandas
+numpy
+scipy
+matplotlib
+reportlab
+pillow
+duckdb  # optional: only to run/verify sql/answers.sql
