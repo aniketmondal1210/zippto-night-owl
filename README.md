@@ -51,7 +51,7 @@ pip install -r requirements.txt
 python analysis.py        # cleaning, 12 answers, experiment, outputs/*.csv + metrics.json
 python make_charts.py     # charts/*.png
 python make_dashboard.py  # dashboard/index.html
-python make_report.py     # report/*.pdf (needs reportlab + DejaVu fonts for ₹)
+python make_report.py     # report/*.pdf (needs reportlab + DejaVu fonts for ₹) `
 
 ```
 SQL: load the CSVs into DuckDB (load `orders.created_at` as VARCHAR — see the warning at
