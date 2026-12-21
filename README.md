@@ -95,5 +95,3 @@ reconcile). AI was wrong twice, both caught by checks: exact-duplicate detection
       experiment result could be wrong (novelty decay, conditioning on ordering,
       spillovers) — all covered in the report.
 ```
-
-`
