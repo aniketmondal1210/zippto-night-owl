@@ -42,9 +42,7 @@ stores, and re-test Bengaluru + Mumbai against breakeven thresholds (~47 orders/
 | Bonus | Daytime halo test + 4-week forecast (report); ask-the-data (dashboard) |
 
 ## How to run
-```
-
-bash
+```bash
 pip install -r requirements.txt
 # place the dataset files in data/raw/ (orders.csv, customers.csv, stores.csv,
 # riders.csv, experiment_assignment.csv, cost_sheet.json, cost_rider_by_hour.csv)
