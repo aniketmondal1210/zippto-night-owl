@@ -80,18 +80,3 @@ validated by invariants (cleaned city = store/customer city; all refunds link; r
 reconcile). AI was wrong twice, both caught by checks: exact-duplicate detection missed
 2,569 duplicates, and the first city map silently left `'bengaluru '`/`'hyderabad '`
 (trailing space) unmapped, creating phantom cities. Full detail in the report.
-
-## Submission checklist
-
-- [ ] Create a **public** GitHub repo (after the brief unlocks) and push this folder.
-- [ ] Report link: `report/Zippto_Night_Owl_Report.pdf` in the repo (public), or upload
-      it and paste the public link in the submission form.
-- [ ] Dashboard link: enable GitHub Pages for this repo and link
-      `https://<username>.github.io/<repo>/dashboard/` — or host `dashboard/index.html`
-      on any static host. It needs no server or build step.
-- [ ] Walkthrough prep: be ready to explain (1) a cleaning decision (dedupe by order_id /
-      trailing-space cities / refund linkage), (2) margin build-up (net revenue → rider →
-      packaging → night store cost; breakeven 47.2 orders/store-night), and (3) why the
-      experiment result could be wrong (novelty decay, conditioning on ordering,
-      spillovers) — all covered in the report.
-```
