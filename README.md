@@ -4,6 +4,18 @@ Data Analyst (Gen AI) Build project. Zippto launched midnight–4 AM delivery in
 8 weeks ago and waived the delivery fee for a random half of users. The CFO thinks nights
 burn cash; Growth says they build a habit. This project settles it with data.
 
+## Key results
+
+| Measure | Result |
+|---|---|
+| Night contribution per order (after store cost) | **−₹21.52** |
+| Day contribution per order | **+₹97.17** |
+| Night contribution before store cost | +₹48.71 |
+| Night store cost per order at current volume | ₹70.23 |
+| Orders per store-night: actual vs breakeven | 32.7 vs ~47 |
+| Free-delivery lift in night orders per assigned user | +14.85% (0.7467 vs 0.6501) |
+| Free-delivery effect on contribution per user | −₹12.48 |
+
 ## Decision
 
 **Keep nights, but shrink and reprice them.** Night orders lose **₹21.52 per order** after
@@ -42,6 +54,7 @@ stores, and re-test Bengaluru + Mumbai against breakeven thresholds (~47 orders/
 | Bonus | Daytime halo test + 4-week forecast (report); ask-the-data (dashboard) |
 
 ## How to run
+
 ```bash
 pip install -r requirements.txt
 # place the dataset files in data/raw/ (orders.csv, customers.csv, stores.csv,
@@ -49,9 +62,9 @@ pip install -r requirements.txt
 python analysis.py        # cleaning, 12 answers, experiment, outputs/*.csv + metrics.json
 python make_charts.py     # charts/*.png
 python make_dashboard.py  # dashboard/index.html
-python make_report.py     # report/*.pdf (needs reportlab + DejaVu fonts for ₹) `
-
+python make_report.py     # report/*.pdf (needs reportlab + DejaVu fonts for ₹)
 ```
+
 SQL: load the CSVs into DuckDB (load `orders.created_at` as VARCHAR — see the warning at
 the top of `sql/answers.sql`) and run the file; it reproduces all 12 answers exactly.
 The pandas and SQL pipelines were cross-checked against each other.
