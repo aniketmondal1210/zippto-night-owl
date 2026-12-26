@@ -91,3 +91,5 @@ validated by invariants (cleaned city = store/customer city; all refunds link; r
 reconcile). AI was wrong twice, both caught by checks: exact-duplicate detection missed
 2,569 duplicates, and the first city map silently left `'bengaluru '`/`'hyderabad '`
 (trailing space) unmapped, creating phantom cities. Full detail in the report.
+
+Links checked 26 Dec 2026.
